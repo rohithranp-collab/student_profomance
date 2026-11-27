@@ -1,1 +1,2 @@
-print("engineering")
+import numbers
+int=numbers.Integral
